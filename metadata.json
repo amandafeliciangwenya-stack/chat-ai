@@ -1,0 +1,7 @@
+{
+  "name": "Chat AI",
+  "description": "An AI-powered chat application that explains complex AI concepts in simple terms, provides real-world examples, discusses ethical considerations, and suggests further learning paths.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
